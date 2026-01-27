@@ -1,4 +1,6 @@
 ![image alt](https://github.com/Akshima-chandel/FitTrack--Case-study/blob/cc950a11d1b75f52df0601b6d3da45af1029a006/Screenshot%202026-01-27%20145658.png).
+![image alt](https://github.com/Akshima-chandel/FitTrack--Case-study/blob/7136890fc5dc47fc2e40771f5965691e9abc902c/Screenshot%202026-01-27%20145714.png).
+![image alt].
 ![image alt].
 
 # Fitness Tracker Dashboard
