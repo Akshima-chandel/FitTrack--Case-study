@@ -1,3 +1,5 @@
+![image alt].
+
 # Fitness Tracker Dashboard
 
 A simple fitness tracker web application built with Next.js and React for tracking daily fitness activities, viewing statistics, and providing feedback.
